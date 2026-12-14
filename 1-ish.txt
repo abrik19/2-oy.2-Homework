@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int main() {
+int massiv[5] = {1, 2, 3, 4, 5};
+    
+for(int a = 0; a < 5; a++) {
+    printf("%d ", massiv[a]);
+}
+
+return 0;
+}
